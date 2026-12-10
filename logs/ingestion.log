@@ -1,0 +1,56 @@
+2026-12-10 21:02:05,444 | INFO | FundScope ingestion started
+2026-12-10 21:02:05,445 | INFO | Scheme data fetched successfully
+2026-12-10 21:02:05,445 | WARNING | Testing warning message
+2026-12-10 21:02:05,445 | ERROR | Testing error message
+2026-12-10 21:10:41,979 | INFO | Processing scheme: 119551
+2026-12-10 21:10:44,718 | INFO | Previous records: 3366
+2026-12-10 21:10:44,718 | INFO | New records added: 0
+2026-12-10 21:10:44,719 | INFO | Total records: 3366
+2026-12-10 21:11:09,865 | INFO | 
+Validating: data/raw/nav\100027.json
+2026-12-10 21:11:09,887 | INFO | Total records: 531
+2026-12-10 21:11:09,887 | INFO | Valid records: 531
+2026-12-10 21:11:09,888 | INFO | Errors found: 0
+2026-12-10 21:11:09,888 | INFO | 
+Validating: data/raw/nav\100028.json
+2026-12-10 21:11:09,899 | INFO | Total records: 531
+2026-12-10 21:11:09,899 | INFO | Valid records: 531
+2026-12-10 21:11:09,899 | INFO | Errors found: 0
+2026-12-10 21:11:09,899 | INFO | 
+Validating: data/raw/nav\100029.json
+2026-12-10 21:11:09,907 | INFO | Total records: 531
+2026-12-10 21:11:09,907 | INFO | Valid records: 531
+2026-12-10 21:11:09,908 | INFO | Errors found: 0
+2026-12-10 21:11:09,908 | INFO | 
+Validating: data/raw/nav\100030.json
+2026-12-10 21:11:09,917 | INFO | Total records: 531
+2026-12-10 21:11:09,917 | INFO | Valid records: 531
+2026-12-10 21:11:09,917 | INFO | Errors found: 0
+2026-12-10 21:11:09,918 | INFO | 
+Validating: data/raw/nav\100031.json
+2026-12-10 21:11:09,930 | INFO | Total records: 531
+2026-12-10 21:11:09,931 | INFO | Valid records: 531
+2026-12-10 21:11:09,931 | INFO | Errors found: 0
+2026-12-10 21:11:09,931 | INFO | 
+Validating: data/raw/nav\119551.json
+2026-12-10 21:11:09,997 | INFO | Total records: 3366
+2026-12-10 21:11:09,997 | INFO | Valid records: 3366
+2026-12-10 21:11:09,997 | INFO | Errors found: 0
+2026-12-10 22:32:13,119 | INFO | Starting NAV ingestion pipeline
+2026-12-10 22:32:13,120 | INFO | Processing scheme: 100027
+2026-12-10 22:32:13,986 | INFO | Scheme 100027: Previous=531, New=0, Total=531
+2026-12-10 22:32:14,991 | INFO | Processing scheme: 100028
+2026-12-10 22:32:15,658 | INFO | Scheme 100028: Previous=531, New=0, Total=531
+2026-12-10 22:32:16,664 | INFO | Processing scheme: 100029
+2026-12-10 22:32:17,247 | INFO | Scheme 100029: Previous=531, New=0, Total=531
+2026-12-10 22:32:18,250 | INFO | Processing scheme: 100030
+2026-12-10 22:32:18,884 | INFO | Scheme 100030: Previous=531, New=0, Total=531
+2026-12-10 22:32:19,888 | INFO | Processing scheme: 100031
+2026-12-10 22:32:20,489 | INFO | Scheme 100031: Previous=531, New=0, Total=531
+2026-12-10 22:32:21,494 | INFO | ========== INGESTION SUMMARY ==========
+2026-12-10 22:32:21,495 | INFO | Total schemes processed: 5
+2026-12-10 22:32:21,495 | INFO | Successful schemes: 5
+2026-12-10 22:32:21,496 | INFO | Failed schemes: 0
+2026-12-10 22:32:21,496 | INFO | New NAV records added: 0
+2026-12-10 22:32:21,497 | INFO | Pipeline status: SUCCESS
+2026-12-10 22:32:21,497 | INFO | ========================================
