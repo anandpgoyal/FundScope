@@ -1,4 +1,4 @@
-package com.fundscope
+//package com.fundscope
 import org.apache.spark.sql.SparkSession
 
 object Main {
